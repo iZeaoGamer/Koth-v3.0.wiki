@@ -17,11 +17,11 @@ use koth\KothPlayer;
 
 Once you’ve done that, you might want to rename this from:
 ```php
-class TestPlayer extends Player){
+class TestPlayer extends Player{
 ```
 to
 ```php
-class TestPlayer extends KothPlayer){
+class TestPlayer extends KothPlayer{
 ```
 
 If you haven’t yet created the plugin from other player data’s, then you can use the following:
@@ -46,7 +46,7 @@ When created, you can now create the class and its codes, like so:
 ```php
 use koth\KothPlayer;
 
-class TestPlayer extends KothPlayer){
+class TestPlayer extends KothPlayer{
 ```
 ## Note you don’t have to put much into it if you don’t want to, since KothPlayer is generating the Koth related things. You can add more into it if you want to, but this is just an simple example that allows you to support KothPlayer class using another player class, which extends KothPlayer. You can make as much use as you want to with this, implement more functions, whatever. The choices are endless with this. But make sure not to re-add Koth related functions that are already in the KothPlayer::class, since that could cause issues to the plugin.
 If you have any issues with this, please let us know by opening an issue. Thank you!
