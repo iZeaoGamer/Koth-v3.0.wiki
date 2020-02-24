@@ -17,11 +17,11 @@ use koth\KothPlayer;
 
 Once you’ve done that, you might want to rename this from:
 ```php
-class TestPlayer extends Player
+class TestPlayer extends Player){
 ```
 to
 ```php
-class TestPlayer extends KothPlayer
+class TestPlayer extends KothPlayer){
 ```
 
 If you haven’t yet created the plugin from other player data’s, then you can use the following:
